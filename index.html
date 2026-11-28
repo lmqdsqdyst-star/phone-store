@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07101f"><title>PHONE STORE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">P</span><span>PHONE <b>STORE</b><small>TECHNOLOGY & MORE</small></span></a>
+  <nav><a href="#products" data-ar="المنتجات" data-fr="Produits">المنتجات</a><a href="#categories" data-ar="الأقسام" data-fr="Catégories">الأقسام</a></nav>
+  <div class="actions"><button id="langBtn" class="ghost">Français 🇫🇷</button><a class="admin-link" href="admin.html">Admin</a></div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow" data-ar="مرحباً بك في متجرنا" data-fr="Bienvenue dans notre boutique">مرحباً بك في متجرنا</span>
+ <h1 data-ar="اكتشف عالم التكنولوجيا" data-fr="Découvrez la technologie">اكتشف عالم التكنولوجيا</h1>
+ <p data-ar="هواتف ذكية وإلكترونيات مختارة بعناية، بأثمنة مناسبة وخدمة مميزة." data-fr="Smartphones et électronique soigneusement sélectionnés, à des prix attractifs.">هواتف ذكية وإلكترونيات مختارة بعناية، بأثمنة مناسبة وخدمة مميزة.</p>
+ <a class="primary" href="#products" data-ar="تصفح المنتجات ←" data-fr="Voir les produits ←">تصفح المنتجات ←</a>
+ <div class="trust"><span>✓ <i data-ar="منتجات مختارة" data-fr="Produits sélectionnés">منتجات مختارة</i></span><span>✓ <i data-ar="خدمة الزبناء" data-fr="Service client">خدمة الزبناء</i></span><span>✓ <i data-ar="طلب سهل عبر واتساب" data-fr="Commande via WhatsApp">طلب سهل عبر واتساب</i></span></div>
+ </div><div class="hero-art"><div class="orb"></div><div class="phone phone-back"></div><div class="phone phone-front"><i></i></div><div class="spark">✦</div></div>
+</section>
+<section id="categories" class="categories">
+ <div class="section-head"><div><span class="eyebrow">SHOP BY CATEGORY</span><h2 data-ar="تسوق حسب الفئة" data-fr="Acheter par catégorie">تسوق حسب الفئة</h2></div></div>
+ <div class="cat-grid"><button class="cat active" data-cat="الكل" data-fr-cat="Tout">📱 <span data-ar="الكل" data-fr="Tout">الكل</span></button><button class="cat" data-cat="هواتف" data-fr-cat="Téléphones">📲 <span data-ar="الهواتف الذكية" data-fr="Téléphones">الهواتف الذكية</span></button><button class="cat" data-cat="سماعات" data-fr-cat="Audio">🎧 <span data-ar="السماعات" data-fr="Audio">السماعات</span></button><button class="cat" data-cat="إكسسوارات" data-fr-cat="Accessoires">⌚ <span data-ar="الإكسسوارات" data-fr="Accessoires">الإكسسوارات</span></button></div>
+</section>
+<section id="products" class="products">
+ <div class="section-head"><div><span class="eyebrow">OUR COLLECTION</span><h2 data-ar="منتجاتنا" data-fr="Nos produits">منتجاتنا</h2></div><input id="search" type="search" placeholder="ابحث عن منتج..." aria-label="Search"></div>
+ <div id="productGrid" class="product-grid"><div class="empty">جاري تحميل المنتجات...</div></div>
+</section>
+</main>
+<footer><div class="brand"><span class="brand-mark">P</span><span>PHONE <b>STORE</b></span></div><p data-ar="© PHONE STORE — جميع الحقوق محفوظة" data-fr="© PHONE STORE — Tous droits réservés">© PHONE STORE — جميع الحقوق محفوظة</p></footer>
+<a id="waFloat" class="wa-float" href="#" target="_blank" rel="noopener">WhatsApp ↗</a>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
